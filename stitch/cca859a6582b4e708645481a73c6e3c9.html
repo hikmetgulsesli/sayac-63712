@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sayaç</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#464554",
+                        "secondary": "#575992",
+                        "surface-container-low": "#f2f4f6",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#f7f9fb",
+                        "surface-tint": "#494bd6",
+                        "on-secondary-fixed-variant": "#404178",
+                        "on-primary-container": "#fffbff",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#da3437",
+                        "secondary-fixed": "#e1e0ff",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#c0c1ff",
+                        "background": "#f7f9fb",
+                        "primary-fixed": "#e1e0ff",
+                        "surface-container-high": "#e6e8ea",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb3ad",
+                        "outline": "#767586",
+                        "on-tertiary-fixed-variant": "#930013",
+                        "primary": "#4648d4",
+                        "on-primary-fixed": "#07006c",
+                        "secondary-fixed-dim": "#c0c1ff",
+                        "primary-container": "#6063ee",
+                        "on-tertiary-fixed": "#410004",
+                        "inverse-surface": "#2d3133",
+                        "surface-variant": "#e0e3e5",
+                        "surface": "#f7f9fb",
+                        "surface-dim": "#d8dadc",
+                        "inverse-on-surface": "#eff1f3",
+                        "on-tertiary-container": "#fffbff",
+                        "tertiary-fixed": "#ffdad7",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#494b83",
+                        "tertiary": "#b61722",
+                        "on-primary-fixed-variant": "#2f2ebe",
+                        "on-surface": "#191c1e",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e0e3e5",
+                        "secondary-container": "#bdbefe",
+                        "surface-container": "#eceef0",
+                        "on-background": "#191c1e",
+                        "inverse-primary": "#c0c1ff",
+                        "outline-variant": "#c7c4d7",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#13144a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-display-lg {
+            font-size: 5rem;
+            line-height: 1;
+            letter-spacing: -0.02em;
+        }
+        @media (min-width: 768px) {
+            .text-display-lg {
+                font-size: 8rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex selection:bg-primary selection:text-on-primary">
+<aside class="hidden md:flex flex-col h-screen p-6 bg-surface-container-lowest text-primary font-['Inter'] text-sm font-medium w-64 border-r-0 shadow-[20px_0_40px_rgba(25,28,30,0.04)] z-20 sticky top-0">
+<div class="mb-10 pl-4">
+<h1 class="text-xl font-bold tracking-tight text-on-surface">SAYAÇ</h1>
+<p class="text-xs text-on-surface-variant font-normal mt-1 opacity-70">Ethereal Precision</p>
+</div>
+<nav class="flex flex-col gap-2 flex-grow">
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-primary font-bold border-r-4 border-primary bg-surface-container-low transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+                Sayaç
+            </a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+                Geçmiş
+            </a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-all duration-300 mt-auto" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                Ayarlar
+            </a>
+</nav>
+</aside>
+<div class="flex-1 flex flex-col min-h-screen relative">
+<header class="fixed top-0 w-full z-10 flex items-center justify-between px-6 py-4 bg-surface-container-lowest/85 backdrop-blur-xl md:hidden">
+<h1 class="text-sm font-semibold tracking-[0.2em] uppercase text-on-surface-variant">SAYAÇ</h1>
+<button aria-label="Reset" class="text-primary hover:opacity-70 transition-opacity active:scale-95">
+<span class="material-symbols-outlined" data-icon="rotate_left">rotate_left</span>
+</button>
+</header>
+<main class="flex-1 flex items-center justify-center p-6 mt-16 md:mt-0">
+<div class="bg-surface-container-lowest rounded-[2rem] p-8 md:p-16 w-full max-w-md flex flex-col items-center justify-center relative shadow-[0_20px_40px_rgba(25,28,30,0.04)] border border-outline-variant/15 before:absolute before:inset-0 before:bg-gradient-to-br before:from-surface-container-lowest before:to-surface-container-low/50 before:rounded-[2rem] before:-z-10">
+<div class="mb-4 bg-surface-container px-4 py-1.5 rounded-full">
+<span class="text-xs font-medium text-on-surface-variant tracking-wider uppercase">Mevcut Değer</span>
+</div>
+<div class="text-display-lg font-bold text-on-surface mb-12 tabular-nums">
+                    42
+                </div>
+<div class="flex items-center gap-6 mb-12">
+<button class="w-16 h-16 rounded-2xl bg-surface-container-high text-primary flex items-center justify-center hover:bg-surface-container transition-colors active:scale-95 group shadow-sm">
+<span class="material-symbols-outlined text-3xl group-hover:scale-110 transition-transform" data-icon="remove">remove</span>
+</button>
+<button class="w-20 h-20 rounded-2xl bg-gradient-to-br from-primary to-primary-container text-on-primary flex items-center justify-center hover:opacity-90 transition-all active:scale-95 shadow-[0_8px_16px_rgba(70,72,212,0.2)] group">
+<span class="material-symbols-outlined text-4xl group-hover:scale-110 transition-transform" data-icon="add" data-weight="fill">add</span>
+</button>
+</div>
+<button class="flex items-center gap-2 px-6 py-3 rounded-xl text-on-surface-variant hover:text-tertiary hover:bg-tertiary/10 transition-colors active:scale-95 group text-sm font-medium">
+<span class="material-symbols-outlined text-xl group-hover:-rotate-45 transition-transform duration-300" data-icon="rotate_left">rotate_left</span>
+                    Sıfırla
+                </button>
+</div>
+</main>
+</div>
+</body></html>
